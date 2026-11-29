@@ -1,0 +1,1 @@
+"""Monthly energy summary prototype."""
